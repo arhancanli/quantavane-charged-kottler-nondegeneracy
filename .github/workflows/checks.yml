@@ -10,7 +10,7 @@ permissions:
 jobs:
   programs:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     defaults:
       run:
         shell: bash -eo pipefail {0}
@@ -40,6 +40,15 @@ jobs:
       - name: Vector type, exceptional curve, signs (Sections 5 to 7)
         run: |
           for seed in 1 2 3; do ./run_and_check.sh python3 check_signs.py $seed; done
+      - name: Extremal holes, exponents from the full metric (Section 9.4)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_exponents.py $seed; done
+      - name: Extremal holes, algebra and signs (Section 9)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_extremal.py $seed; done
+      - name: Dyonic holes (Section 10)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_dyonic.py $seed; done
       - name: The checker rejects a failing program
         run: |
           if ./run_and_check.sh python3 -c "print('RESULT 1 FAILED')"; then exit 1; fi

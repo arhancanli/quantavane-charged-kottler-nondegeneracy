@@ -1,0 +1,296 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newcommand{\texorpdfstring}[2]{#1}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}\newtheorem{proposition}[lemma]{Proposition}
+\newcommand{\al}{\alpha}\newcommand{\om}{\omega}\newcommand{\M}{\mathcal M}\newcommand{\nn}{\nu}
+\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}\newcommand{\Lie}{\mathcal L}\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\divg}{\operatorname{div}}\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\la}{\lambda}\newcommand{\eps}{\varepsilon}\newcommand{\vr}{\varrho}\newcommand{\vt}{\vartheta}\newcommand{\ab}{\mathfrak a}\newcommand{\ha}{\hat a}\newcommand{\Bv}{\mathcal B}
+\newcommand{\EE}{\mathcal E}\newcommand{\JJ}{\mathcal J}
+\emergencystretch=1.5em
+\title{Non-degeneracy of the charged Riemannian Kottler metrics\\ and static Einstein--Maxwell black holes\\ with negative cosmological constant}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+We study the linearised Einstein--Maxwell equations, in harmonic and Lorenz gauge, at the charged Kottler (Reissner--Nordstr\"om--anti-de~Sitter) metrics on $\mathbb R^2\times N$, where $N$ is closed, of dimension $n\ge2$ and constant curvature $K$. The electric field is imaginary, because it comes from a real Lorentzian black hole. We prove that there is no $L^2$ kernel, for every mass and every charge with a non-degenerate horizon, except for $K=1$ on the curve where the temperature at fixed potential is minimal; there the kernel has dimension one. The curve is known from the thermodynamics of these black holes; that nothing else occurs is the content of the theorem. For closed Einstein horizons the same holds under a lower bound on the Lichnerowicz Laplacian of $N$ that does not depend on the charge. Chru\'sciel and Delay, and Chru\'sciel, Delay and Klinger constructed static and stationary solutions with a small Maxwell field near Einstein metrics. With the theorem their method and Lee's Fredholm theory give such black holes near every non-exceptional charged Kottler metric, whose field need not be small: one for each small change of the metric and of the potential at infinity. Nothing is shown about large changes of these data, about bounds that are uniform near extremality, or about dynamical stability.
+\end{abstract}
+
+\section{The question and the results}
+\subsection{Metrics and operator}
+Let $n\ge2$, $\nn=n-1$, $K\in\{1,0,-1\}$, and let $(N,\gamma)$ be closed and connected, of dimension $n$, with $\Ric\gamma=\nn K\gamma$. For $M,Q\in\mathbb R$ let
+\begin{equation}\label{metric} g=f\,dt^2+\frac{dr^2}f+r^2\gamma,\qquad f=K+r^2-\frac{2M}{r^{\nn}}+\frac{Q^2}{r^{2\nn}} ,\end{equation}
+where the largest zero $r_h>0$ of $f$ is simple and $t$ has the period $\beta=4\pi/f'(r_h)$. Then $g$ is a smooth complete metric on $\M=\mathbb R^2\times N$. Let $c>0$ be the coupling constant and
+\begin{equation}\label{pot}\begin{gathered} A=\phi(r)\,dt,\qquad \phi(r_h)=0,\qquad\phi'=e\,r^{-n},\qquad c\,e^2=-n\nn Q^2,\\ \Phi=\phi(\infty)=\frac e{\nn r_h^{\nn}},\qquad q=\frac{Q^2}{r_h^{2\nn}}=-\frac{c\nn}n\Phi^2 .\end{gathered}\end{equation}
+So $e$ and $\Phi$ are \emph{imaginary}: with $t=it_L$ the pair $(g,A)$ becomes the static black hole with a real electric field. With $F=dA$ the pair solves
+\begin{equation}\label{EM}\EE:=\Ric g+(n+1)g-c\Bigl(F_{\mu\al}F_\nu{}^\al-\tfr1{2n}F_{\al\beta}F^{\al\beta}g_{\mu\nu}\Bigr)=0,\qquad \JJ_\nu:=\nabla^\mu F_{\mu\nu}=0 .\end{equation}
+Let $b(h)=\divg h-\frac12d\tr h$ and $(\delta^*\xi)_{\mu\nu}=\frac12(\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu)$. On pairs of a complex symmetric tensor $h$ and a complex one-form $a$ we consider
+\begin{equation}\label{P} P(h,a)=\bigl(\EE'(h,a)-\delta^*b(h),\ \ \JJ'(h,a)+d\,\divg a\bigr),\end{equation}
+where $\EE',\JJ'$ are the derivatives of $\EE,\JJ$ at $(g,A)$. This is the linearisation of the Einstein--Maxwell system in harmonic and Lorenz gauge, with leading part $\frac12\nabla^*\nabla$, $-\nabla^*\nabla$. For $Q\ne0$ it couples $h$ and $a$ and has complex coefficients. If $Q=0$, it is the sum of $\frac12(\Delta_L+2(n+1))$ and minus the Hodge Laplacian.
+
+\subsection{What is due to others}\label{known}
+\emph{The question and the method.} Chru\'sciel and Delay \cite{CD} constructed static Einstein--Maxwell solutions without horizon with $\Lambda<0$ near an Einstein metric that is non-degenerate, that is, for which $\Delta_L+2(n+1)$ has no $L^2$ kernel. Chru\'sciel, Delay and Klinger \cite{CDK3,CDK4} did this for stationary solutions with many matter fields and, in \cite[Theorem~4.8]{CDK4}, for black holes: near a static vacuum black hole whose Riemannian metric is non-degenerate and has no $L^2$ harmonic one-forms, for small matter fields. In all of these the background is a vacuum metric. For other backgrounds they write that the construction works ``provided that the linearisations of the matter equations lead to isomorphisms. This last property appears to require a case-by-case analysis'' \cite[p.~3]{CDK3}. L.~L.~de~Lima \cite{dL} has a theorem of this kind for Yang--Mills fields near Poincar\'e--Einstein metrics with flat connections, and mentions, as does Usula \cite{Us}, the difficulty of finding non-trivial non-degenerate connections. The Riemannian charged Kottler metrics are such a background, with an imaginary field.
+
+\emph{Uncharged metrics.} The kernel for $Q=0$ was studied in \cite{ACD,CDK,Kl,De,GH,Ko}; the results used here are in \cite{NK}, where the shares are explained. That there are no $L^2$ harmonic one-forms on $\M$ is a special case of a theorem of Mazzeo \cite{Maz} (Section~\ref{sQ0}).
+
+\emph{Mode equations.} Kodama and Ishibashi \cite{KI2} reduced the perturbations of the charged metrics to master equations. A mode with time dependence $e^{\om t_L}$, $\om>0$, that is regular at the future horizon and a mode on $\M$ with frequency $\om\in\frac{2\pi}\beta\mathbb N$ satisfy the same equations and the same conditions at the ends. So for $Q\ne0$ the scalar modes with $\om\ne0$ and $k^2>0$ were already excluded in our paper \cite[Theorem~1]{CS} on growing modes, and we repeat its deformation of the potential.
+
+\emph{The exceptional curve} \eqref{crit} is known from the thermodynamics of charged black holes in the ensemble with fixed potential, studied by Chamblin, Emparan, Johnson and Myers \cite{CEJM1,CEJM2} and Pe\c{c}a and Lemos \cite{PL}. (Formula numbers are those of the arXiv versions.) At fixed potential the inverse temperature is $\beta=4\pi l^2r_+/\bigl((n-2)l^2(1-c^2\Phi^2)+nr_+^2\bigr)$ in \cite[(24)]{CEJM1} and \cite[(11)]{CEJM2}, where $n$ is our $n+1$, $l=1$, and $c^2\Phi^2$ is our $q$; it is maximal in $r_+$ exactly on \eqref{crit}. For our $n=2$ the curve is the pole of the heat capacity at fixed potential in \cite[(53)]{PL}, and it is the curve $Q=T\sqrt{1-T^2}$ of \cite[Section~VI]{CEJM2}, in the units used there, on which $(\partial Q/\partial\Phi)_T$ is infinite. For $\Lambda=0$ Monteiro and Santos \cite{MS} studied the negative mode of the Riemannian Reissner--Nordstr\"om metric at fixed charge, which disappears where the specific heat at fixed charge becomes positive.
+
+\emph{Low temperature.} For flat $N$ and $n=2$ Donos and Kailidis \cite{DK} studied the same linearised equations in another gauge and computed the eigenvalues of the fluctuation operator that go to zero for $T\to0$, also at finite momentum; see also \cite{KMRRT}, where eigenvalues that vanish linearly with $T$ are found. The theorem below agrees with this. By Proposition~\ref{G} every $L^2$ solution of the linearised equations can be brought into the gauge used here; so for $T>0$, apart from the case \eqref{crit}, there is none except pure gauge fields.
+
+\emph{Solutions.} Static charged black holes in anti-de~Sitter space with non-uniform potential at infinity were constructed by Herdeiro and Radu \cite{HR}; black holes with a dipole potential are in \cite{Co}, and holographic lattices in \cite{HST}. We have read only the abstracts of \cite{MS,HR,Co,HST,KMRRT}, and we quote \cite{Us} and \cite{Maz} from \cite{dL}.
+
+\subsection{Results}
+\begin{theorem}\label{A} {\rm(a)} Let $N$ have constant curvature $K$. The $L^2$ kernel of $P$ is zero for all $M,Q$ allowed in \eqref{metric}, except if $K=1$ and
+\begin{equation}\label{crit}(n+1)\,r_h^2=(n-1)(1-q),\qquad 0\le q<1 .\end{equation}
+In this case it has complex dimension one. It is spanned by the variation of $(M,Q)$ that changes neither $\beta$ nor $\Phi$, in the gauge of $P$.
+
+{\rm(b)} Let $N$ be closed Einstein. Apart from the element in {\rm(a)} the kernel consists of modes of tensor type, $a=0$ and $h=2r^2\psi\,T$ with a transverse traceless (TT) tensor $T$ on $N$. For any charge there are none if the Lichnerowicz Laplacian $\Delta_L^N$ on TT tensors satisfies
+\begin{equation}\label{T1}\Delta_L^N\ge\tfr14(n-1)(9-n)\ \ (K=1),\qquad\Delta_L^N\ge0\ \ (K=0),\qquad\Delta_L^N\ge-2(n-1)\ \ (K=-1).\end{equation}
+\end{theorem}
+Spaces of constant curvature satisfy \eqref{T1}, and the bound is the one of the uncharged case. By Lemma~\ref{L2} the theorem also says: an $L^2$ solution of the linearised equations \eqref{EM} in this gauge is zero, apart from the exceptional case.
+
+\begin{theorem}\label{B} Let $(g,A)$ be as in \eqref{metric}, \eqref{pot}, with $N$ of constant curvature or Einstein with \eqref{T1}, and not in the case \eqref{crit}. Let $0<\al<1$. For every symmetric two-tensor $\Theta$ and every one-form $\theta$ on $\partial\M=S^1_\beta\times N$ that do not depend on $t$ and are small in $C^{2,\al}$ there is a solution $(g',A')$ of \eqref{EM} on $\M$ near $(g,A)$, with conformal infinity $[dt^2+\gamma+\Theta]$ and $A'|_{\partial\M}=\Phi\,dt+\theta$, and $\partial_t$ is a symmetry of it. In the gauge of Section~\ref{sB} it is unique. If $\Theta_{tt},\Theta_{ij},\theta_i$ are real and $\Theta_{ti},\theta_t$ imaginary, then with $t=it_L$ it is a real stationary black hole with a smooth Killing horizon of surface gravity $2\pi/\beta$, on which the potential $A'(\partial_t)$ vanishes. If in addition $\Theta_{ti}=0$ and $\theta_i=0$, it is static.\end{theorem}
+The charge of $(g,A)$ need not be small. How small $\Theta$ and $\theta$ have to be depends on $(g,A)$.
+
+\subsection{The exceptional curve in plain words}
+Keep the potential fixed and vary the size of the black hole. As $q$ depends only on $\Phi$, the temperature is
+\begin{equation}\label{temp} T=\frac1\beta=\frac{f'(r_h)}{4\pi}=\frac1{4\pi}\Bigl[(n+1)r_h+\frac{(n-1)(K-q)}{r_h}\Bigr].\end{equation}
+For a flat or hyperbolic horizon, and for a spherical one with $q\ge1$, that is, with a potential at or above a critical value, a larger black hole is always hotter. For a spherical horizon and $q<1$ there is a smallest temperature. Above it there are two black holes, a small and a large one, with the same temperature and the same potential, and at the smallest temperature they merge. This is \eqref{crit}. The difference of two infinitely close black holes with equal temperature and potential is the element of the kernel. It is the point where the specific heat at fixed potential, $n\,\mathcal S\,\frac{(n+1)r_h^2+(n-1)(K-q)}{(n+1)r_h^2-(n-1)(K-q)}$ with the entropy $\mathcal S\sim r_h^n$, changes its sign through infinity. If instead the charge is fixed, one has other conditions at infinity and another curve, which plays no role here.
+
+\subsection{What is not shown}
+Nothing is proved about: degenerate (extremal) horizons; large changes of the data at infinity; bounds that are uniform near extremality or near \eqref{crit}; the spectrum of $P$ away from zero; dynamical stability, since only the frequencies $\om\in\frac{2\pi}\beta\mathbb Z$ are considered; magnetic charge, for $n=2$. A \emph{real} Riemannian electric field ($Q^2<0$) is not covered: the signs in \eqref{sos} and in \eqref{Aeq} change. For $Q\ne0$ we do not discuss whether \eqref{T1} is necessary.
+
+\section{Modes, decay and gauge}\label{sM}
+We call $\mathbb R^2$ with the metric $f\,dt^2+dr^2/f$ the \emph{disc}, its centre $r=r_h$ the \emph{bolt}, $\vr$ the distance from it, and $D_a$ its covariant derivative; $\epsilon_{rt}=1$, $*$ is the Hodge star of the disc. The background field is $F=e\,r^{-n}dr\wedge dt$. The eigenvalues of $\Ric g$ are $-(n+1)-\nn^2Q^2r^{-2n}$ on the disc and $-(n+1)+\nn Q^2r^{-2n}$ along $N$.
+
+Let $(h,a)\in L^2$ and $P(h,a)=0$. Then $(h,a)$ is smooth, with all covariant derivatives in $L^2$. $P$ commutes with $\partial_t$ and with the projections onto the harmonics of $N$. So every projection is again in the kernel, and it is enough to study \emph{modes}: coefficients $e^{i\om t}$ times functions of $r$, $\om\in\frac{2\pi}\beta\mathbb Z$, times one harmonic,
+\begin{align*}&\text{scalar type:}&& h_{ab}=f_{ab}S,\quad h_{ai}=rf_aS_i,\quad h_{ij}=2r^2(H_L\gamma_{ij}S+H_TS_{ij}),\quad a=a_bS\,dx^b+a_SS_i\,dz^i;\\
+&\text{vector type:}&& h_{ab}=0,\quad h_{ai}=rf_aV_i,\quad h_{ij}=2r^2H_TV_{ij},\quad a=y\,V_i\,dz^i;\\
+&\text{tensor type:}&& h_{ab}=0,\quad h_{ai}=0,\quad h_{ij}=2r^2\psi\,T_{ij},\quad a=0.\end{align*}
+Here $-\Delta_\gamma S=k^2S$, $S_i=-k^{-1}\nabla_iS$, $S_{ij}=k^{-2}\nabla_i\nabla_jS+\frac1n\gamma_{ij}S$; $V$ is divergence-free, $-\nabla^2V=k_V^2V$, $V_{ij}=-\frac1{2k_V}(\nabla_iV_j+\nabla_jV_i)$ or $0$ if $k_V=0$; $T$ is TT with $\Delta_L^NT=\la_LT$. The coefficients are smooth tensors and functions on the disc.
+
+\begin{lemma}[decay]\label{L1} Let $\delta<n+1$ and $\delta'<n$. For a mode in the kernel the components of $h,\nabla h$ in the frame $f^{-1/2}\partial_t,f^{1/2}\partial_r,r^{-1}e_i$ are $O(r^{-\delta})$, those of $a,\nabla a$ are $O(r^{-\delta'})$. The same holds if instead of $(h,a)\in L^2$ one knows $|h|=O(r^{-\eps})$, $|a|=O(r^{-1-\eps})$ with some $\eps>0$. A one-form $\xi$ (one mode) with $\nabla^*\nabla\xi=\Ric\xi$ and $|\xi|\to0$ is $O(r^{-n-1})$.\end{lemma}
+\begin{proof} For one mode the equation is a linear system of ordinary differential equations. In terms of $x=1/r$ and frame components it has a regular singular point at $x=0$, since $f=r^2(1+O(x^2))$ is analytic there and $\om^2/f$, $k^2/r^2$, $F=O(x^n)$ vanish at $x=0$. So the components are finite sums of $x^\mu(\log x)^j$ times analytic functions. The exponents of the system at $x=0$ are those of hyperbolic space, where $h$ and $a$ decouple: for $h$ they are $\le0$ or $\ge n+1$, for $a$ they are $1,n$ (components along the boundary) and $0,n+1$ \cite[Propositions~D and~F]{Lee}, \cite[Section~5.2]{CDK3}. Let $\mu_h,\mu_a$ be the lowest exponents that occur in $h$ and in $a$. As the coupling is $O(x^n)$, either $\mu_h$ is an exponent of the decoupled system or $\mu_h\ge\mu_a+n$, and either $\mu_a$ is one or $\mu_a\ge\mu_h+n$. In both cases of the lemma $\mu_h>0$ and $\mu_a>1$, hence $\mu_h\ge n+1$, $\mu_a\ge n$. For $\xi$ the exponents are $-1,n+2$ and the two roots of $\mu(\mu-n-1)=2(n+1)$.\end{proof}
+
+\begin{lemma}[gauge]\label{L2} {\rm(i)} If $(h,a)\in L^2$ is in the kernel of $P$, then $b(h)=0$, $\divg a=0$, $\EE'(h,a)=0$, $\JJ'(h,a)=0$. {\rm(ii)} If a mode of the kernel is $(\Lie_\xi g,\ i_\xi F+d\la)$ with smooth $\xi,\la$ on $\M$, $|\xi|\to0$, $\la\to0$ for $r\to\infty$, then it is zero.\end{lemma}
+\begin{proof} (i) $\nabla^\nu\JJ_\nu=0$ identically, so $\Delta\divg a=0$ and $\divg a=0$, as $\divg a\in L^2$. Then $\JJ'(h,a)=0$. For all $(g,A)$ one has $b(\EE)_\nu=-c\,F_\nu{}^\mu\JJ_\mu$. The linearisation gives $b(\EE'(h,a))=0$, that is $b(\delta^*\xi)=0$ for $\xi=b(h)$, and $b\,\delta^*=-\frac12(\nabla^*\nabla-\Ric)$ on one-forms. So $\xi=0$ by Proposition~\ref{G}. (ii) By (i) $0=b(\Lie_\xi g)=-(\nabla^*\nabla-\Ric)\xi$. So $\xi\in L^2$ by Lemma~\ref{L1} and $\xi=0$ by Proposition~\ref{G}. Then $\Delta\la=0$, $\la=0$.\end{proof}
+
+\section{The gauge operator}\label{sG}
+For Einstein metrics $\nabla^*\nabla-\Ric=\nabla^*\nabla+n+1$ is positive. Here $\Ric g$ has positive eigenvalues near the horizon if $\nn q>(n+1)r_h^2$, which happens for $K=1$ and a charge close to extremality.
+\begin{proposition}\label{G} For every closed Einstein $N$ and all $M,Q$ allowed in \eqref{metric} the operator $\nabla^*\nabla-\Ric$ on $L^2$ one-forms of $\M$ has a positive lower bound.\end{proposition}
+\begin{proof} Replace $g$ by $g/r_h^2$ and $r,t$ by $r/r_h,t/r_h$. Then the horizon is at $r=1$, and with $L=r_h^2$, $s=r^{-\nn}$
+\begin{equation}\label{fu} f=(1-s)(K-qs)+L(r^2-s),\qquad f'(1)>0\iff\nn q<(n+1)L+\nn K ,\end{equation}
+and $-\Ric$ is $V_1=(n+1)L+\nn^2q\,r^{-2n}$ on the disc and $V_2=(n+1)L-\nn q\,r^{-2n}$ along $N$. Both tend to $(n+1)L>0$, so the essential spectrum is in $[(n+1)L,\infty)$, and it is enough to show $E[\xi]=\int|\nabla\xi|^2-\Ric(\xi,\xi)>0$ for one harmonic, one frequency, $\xi\ne0$ in $H^1$. If $K\le0$, then $V_2>(n+1)L(1-r^{-2n})\ge0$. Let $K=1$.
+
+\emph{Vector type}, $\xi=\varphi V_i\,dz^i$, $\divg V=0$. By Bochner $E=\int|d\xi|^2+|\divg\xi|^2-2\Ric(\xi,\xi)$, where $|d\xi|^2\ge r^{-4}\varphi^2|dV|^2$ (norm of two-forms), and $\int_N|dV|^2\ge2\nn\int_N|V|^2$ because $\int_N|\Lie_V\gamma|^2\ge0$. By \eqref{fu} $2V_2>-2\nn r^{-2n}\ge-2\nn r^{-2}$. So $E>0$.
+
+\emph{Scalar type}, $\xi=T_aS\,dx^a+r\,\eta\,S_i\,dz^i$, $k^2\ge n$ (Lichnerowicz \cite{Li}); for $k=0$ there is only $T_a$, and $V_1>0$. Integration over $N$ gives
+\begin{equation}\label{nab}|\nabla\xi|^2=|D_aT_b|^2+|D\eta|^2+\tfr1{r^2}\bigl[k^2|T|^2+4k\,\eta\,T(\nabla r)+f\eta^2+(k^2-\nn)\eta^2+n\,T(\nabla r)^2\bigr],\end{equation}
+where for complex fields products are to be read as real parts. We need
+\begin{equation}\label{low} f\ge(1-s)^2\qquad(K=1,\ r\ge1).\end{equation}
+This is clear for $q\le1$. For $q>1$ use $L>\nn(q-1)/(n+1)$ and, with $v=1-s$, $\nn r^2=\nn\exp(-\frac2\nn\ln(1-v))\ge\nn+2v+v^2$:
+\[f-(1-s)^2=L(r^2-s)-(q-1)s(1-s)\ge\tfr{q-1}{n+1}\bigl[\nn(r^2-s)-(n+1)s(1-s)\bigr]\ge\tfr{(q-1)(n+2)}{n+1}v^2 .\]
+Expanding $0\le\int r^nf\,|\zeta'+\frac\nn2(1-s)\frac\zeta{rf}|^2dr$ for $\zeta$ with compact support one gets Hardy's inequality
+\begin{equation}\label{hardy}\int_1^\infty r^nf|\zeta'|^2dr\ge\int_1^\infty r^{n-2}\Bigl[\frac{\nn^2}2-\frac{\nn^2}4\frac{(1-s)^2}f\Bigr]|\zeta|^2dr\ge\frac{\nn^2}4\int_1^\infty r^{n-2}|\zeta|^2dr .\end{equation}
+Apply it to $\eta$ and to $|T|$, with $|D_aT_b|\ge|D|T||$. With the radial frame component $T_1=T(\nabla r)/\sqrt f$, and $r^{2-2n}=s^2$,
+\[E\ge\int_1^\infty r^{n-2}\bigl(a_TT_1^2+4k\sqrt f\,\eta\,T_1+a_\eta\eta^2\bigr)dr,\quad\begin{aligned}a_T&=\tfr{\nn^2}4+k^2+nf+(n+1)Lr^2+\nn^2qs^2,\\a_\eta&=\tfr{\nn^2}4+k^2-\nn+f+(n+1)Lr^2-\nn qs^2 .\end{aligned}\]
+We show $a_\eta>0$ and $a_Ta_\eta>4k^2f$ for $r>1$. The derivative of $a_Ta_\eta-4k^2f$ in $k^2$ is $2k^2+(n-3)f+\frac{\nn^2}2-\nn+\nn(\nn-1)qs^2+2(n+1)Lr^2>0$ (for $n=2$ use $f\le1+Lr^2$). So let $k^2=n$. Put $c_1=\frac{\nn^2}4+(n+1)Lr^2$ and $\Gamma=\nn qs^2-c_1$. Then
+\[a_\eta=1+f-\Gamma,\qquad a_T=n(1+f)+nc_1+\nn\Gamma .\]
+If $\Gamma\le0$, then $a_T\ge n(1+f)+c_1$, $a_\eta\ge1+f$, and $a_Ta_\eta>n(1+f)^2\ge4nf$. If $\Gamma>0$, then
+\[\Psi:=a_Ta_\eta-4nf=n(1-f)^2+nc_1(1+f-\Gamma)-\Gamma(1+f)-\nn\Gamma^2\]
+decreases in $\Gamma$. By \eqref{fu} $\Gamma\le\nn s^2-\frac{\nn^2}4-(n+1)L(r^2-s^2)$, and we replace $\Gamma$ by this bound. Put $\Gamma_0=\nn s^2-\frac{\nn^2}4$. As $\Gamma>0$, we have $\nn\le3$ and $0<\Gamma\le\Gamma_0\le1$; $a_\eta\ge1+f-\Gamma_0=(\frac\nn2-1)^2+\nn(1-s^2)+f>0$; further $c_1\ge\nn s^2-\Gamma$ and
+\[f\le(1-s)+L(r^2-s)\le f_m:=(1-s)+\frac{\Gamma_0-\Gamma}{n+1}.\]
+\emph{$n=4$}: $\Gamma\le\frac34$, $c_1\ge\frac94$, so $\Psi\ge4(1-f)^2+9(1+f-\Gamma)-\Gamma(1+f)-3\Gamma^2$. This increases in $f$, and for $f=0$ it is $13-10\Gamma-3\Gamma^2>0$.
+\emph{$n=2,3$}: with $(1-f)^2\ge1-2f$ and $c_1\ge\nn s^2-\Gamma$
+\[\Psi\ge n+n(\nn s^2-\Gamma)(1-\Gamma)-\Gamma-\nn\Gamma^2-f_m\bigl[2n-n\nn s^2+(n+1)\Gamma\bigr],\]
+since the square bracket is $\ge0$. The right side is convex in $\Gamma$, and its derivative at $\Gamma_0$ is $\frac{s^2}3-\frac{29}{12}-3(1-s)$ for $n=2$ and $-\frac32s^2-\frac{11}2-4(1-s)$ for $n=3$, both negative. So it is smallest at $\Gamma=\Gamma_0$, with the values
+\[n=2:\ -s^4+s^3-2s^2+\tfr{13}4s-\tfr7{16}\quad(\tfr12\le s\le1),\qquad n=3:\ (1-s)(8s^3+6s^2+8s+6).\]
+The first is concave with the values $\frac34$ and $\frac{13}{16}$ at the ends, the second is positive for $s<1$. So $\Psi>0$ for $r>1$ and $E>0$.\end{proof}
+
+\section{Scalar type: the equations}\label{sS}
+Let $k^2>0$ and $m=k^2-nK$. Then $m\ge0$, and $m=0$ only for the first eigenvalue of the round sphere \cite{Li,Ob}. In this section $m>0$ and $Q\ne0$. With $X_a=\frac rk(f_a+\frac rkD_aH_T)$ let
+\begin{equation}\label{gi}G=H_L+\frac{H_T}n+\frac{D^ar\,X_a}r,\quad F_{ab}=f_{ab}+D_aX_b+D_bX_a,\quad\ha_b=a_b+\tfr1kD_ba_S+X^aF_{ab}^{\,0},\end{equation}
+where $F^0_{ab}$ is the background field. These are smooth on the disc, and with $\xi=-X_aS\,dx^a-\frac{r^2}kH_TS_i\,dz^i$, $\la=-\frac1ka_SS$
+\begin{equation}\label{split}(h,a)=(\Lie_\xi g,\,i_\xi F+d\la)+\bigl(F_{ab}S\,dx^adx^b+2r^2G\,S\gamma,\ \ha_bS\,dx^b\bigr).\end{equation}
+The last pair solves the linearised equations. Let $R=F^r{}_r$, $P_t=F^t{}_t$, $fF_{tr}=i\om Z$ for $\om\ne0$, $B=rf'-2f$,
+\[H=k^2+\tfr n2B=m+n(n+1)\frac M{r^\nn}-\frac{n^2Q^2}{r^{2\nn}} .\]
+\emph{Maxwell equations.} The component along $S$ is $D_a(r^{n-2}\ha^a)=0$, the others are $D_b\bigl(r^n[(d\ha)^{ba}+2\nn G\,F_0^{ba}]\bigr)=k^2r^{n-2}\ha^a$. So the function $w=r^n{*d\ha}+2\nn eG$, smooth on the disc, satisfies $k^2r^{n-2}\ha^a=\epsilon^{ba}D_bw$. We write $w=-ek^2\ab$. Then
+\begin{equation}\label{Mx}\ha_t=-e\,r^{2-n}f\ab',\quad\ha_r=i\om e\,r^{2-n}\frac\ab f,\qquad(r^{2-n}f\ab')'-\om^2r^{2-n}\frac\ab f=r^{-n}(k^2\ab+2\nn G).\end{equation}
+\emph{Einstein equations.} They contain the trace-free part along $N$ and the constraint equations $D_Ak^A{}_B-\partial_Bk^A{}_A=c\,F_{\mathsf n\mu}F_B{}^\mu$ and $(k^A{}_A)^2-k_{AB}k^{AB}-\operatorname{Scal}=n(n+1)+c\,(F_{\mathsf n\hat t})^2$ of the slices $r=$ const, and $D_Ak^A{}_i-\partial_ik^A{}_A=c\,F_{\mathsf n\mu}F_i{}^\mu$ of the slices $t=$ const, with unit normal $\mathsf n$. The left sides are computed as in \cite[Lemma~4]{NK}; that computation does not use the form of $f$. The linear parts of the sources follow from \eqref{Mx}. The result is
+\begin{align}
+P_t&=-R-2(n-2)G,\label{E1}\\
+R'&=2G'+\tfr{2(n-2)}rG+\tfr{\om^2}{f^2}Z-\tfr{f'}{2f}(R-P_t)-\tfr{n-2}rR+2n\nn Q^2r^{2-2n}\ab',\label{E2}\\
+(r^{n-2}Z)'&=r^{n-2}(R+2\nn G)+2n\nn Q^2r^{-n}\ab\qquad(\om\ne0),\label{E3}\\
+2rfG'&=BG+fR+\tfr{k^2}{nr}Z\quad(\om\ne0),\qquad F_{tr}=\ha_r=0\quad(\om=0),\label{E4}
+\end{align}
+and the scalar equation, in which \eqref{E1}, \eqref{E2} and \eqref{E4} are inserted:
+\begin{equation}\label{E6}\begin{aligned}\tfr HnR=&-\Bigl(\om^2r+\tfr{k^2f'}{2n}\Bigr)\tfr Zf+\Bigl(\tfr{2r^2\om^2}f-\tfr{rf'B}{2f}-\tfr{2(n-2)}nH+\tfr{2\nn m}n+\tfr{2n\nn Q^2}{r^{2\nn}}\Bigr)G\\&+\tfr{2\nn Q^2}{r^{2\nn}}\bigl(k^2\ab+nrf\ab'\bigr).\end{aligned}\end{equation}
+For $\om=0$ we \emph{define} $Z$ by the first equation \eqref{E4}. Then \eqref{E3} holds too: differentiate \eqref{E6} and insert \eqref{E2}, \eqref{E4} and \eqref{Mx}; everything cancels except $-\frac{k^2f'}{2nf}$ times the difference of the two sides of \eqref{E3}, and $f'>0$. (On $[r_h,\infty)$ the function $r^{2\nn+1}f'=2r^{2n}+2\nn Mr^\nn-2\nn Q^2$ is positive at $r_h$ and increases. For $M<0$ this holds because its positivity at $r_h$ gives $r_h^{n+1}>\nn|M|$.)
+
+\emph{Master fields.} Let $A_0>0$ be the positive root of
+\begin{equation}\label{Aeq}A_0^2-2(n+1)MA_0=4mQ^2,\end{equation}
+\[H_-=m+\frac{nA_0}2r^{-\nn},\quad H_+=1-\frac{2nQ^2}{A_0}r^{-\nn},\quad h_\pm=r^{\frac n2-1}H_\pm,\quad p_\pm=\frac f{h_\pm^2},\quad U_\pm=k^2\Bigl(1+\frac2n\frac{rH_\pm'}{H_\pm}\Bigr),\]
+\begin{equation}\label{u}W=n\,r^{n-2}(2rG-Z),\qquad u_-=A_0W-4nQ^2H_-\ab,\qquad u_+=\tfr1nW+A_0H_+\ab .\end{equation}
+\begin{lemma}\label{L4} One has $H=H_+H_-$, $n(A_0^2+4mQ^2)\ab=nA_0u_+-u_-$,
+\begin{equation}\label{WG}\frac{k^2}{nr}W+f\Bigl(W'+\frac{2n^2\nn Q^2}{r^n}\ab\Bigr)=2H\,r^{n-2}G,\qquad W'+\frac{2n^2\nn Q^2}{r^n}\ab=n\,r^{n-2}(2rG'-R),\end{equation}
+\begin{equation}\label{me}(p_\pm u_\pm')'=\Bigl(\frac{U_\pm}{r^2h_\pm^2}+\frac{\om^2}{f\,h_\pm^2}\Bigr)u_\pm\end{equation}
+for all real $\om$, $\om=0$ included. The functions $u_\pm e^{i\om t}$ are smooth on the disc. If $u_+=u_-=0$, then the last pair in \eqref{split} is zero. The identities and \eqref{me} hold for $m=0$ too, if \eqref{E1}--\eqref{E6} hold.\end{lemma}
+\begin{proof} The identities are obtained by insertion of \eqref{Mx}--\eqref{E6}; they are identities of rational functions of $r$, $r^\nn$ and the parameters, and program~1 verifies them. For $\om\ne0$ \eqref{me} are the two master equations of \cite{KI2} for $u_\pm/h_\pm$ with $\partial_t^2=-\om^2$. The functions $G$, $w$, $i\om Z=F(\partial_t,\nabla r)$ and, for $\om=0$, $\frac{k^2}{nr}Z=2r\langle\nabla r,\nabla G\rangle-BG-F(\nabla r,\nabla r)$ are smooth on the disc. If $u_\pm=0$, then $\ab=W=0$, and $G=0$, $Z=0$, $R=0$, $P_t=0$, $\ha=0$ in this order by \eqref{WG}, \eqref{u}, \eqref{E6}, \eqref{E1}, \eqref{Mx}; $H>0$ by Lemma~\ref{L5}.\end{proof}
+
+\begin{lemma}[ends]\label{Lends} Let $u_\pm$ come from a mode in the kernel. At infinity $u_\pm$ is bounded and $p_\pm u_\pm'=O(r^{-\nn})$. At the bolt $p_\pm u_\pm'\bar u_\pm\to0$, and $\int|u_\pm|^2/(fh_\pm^2)\,dr$ converges if $\om\ne0$.\end{lemma}
+\begin{proof} A smooth function $u(r)e^{i\om t}$ on the disc with $\om=2\pi j/\beta$ satisfies $u,fu'=O(\vr^{|j|})$ if $j\ne0$ and $fu'=O(\vr^2)$ if $j=0$; $f\sim\vr^2$ and $dr\sim\vr\,d\vr$. This is the claim at the bolt. At infinity let $\sigma=f_r+\frac rkH_T'$, so $X_r=\frac rk\sigma$. By Lemma~\ref{L1} $\sigma=O(r^{-\delta})$, and from \eqref{gi}
+\[2rG'-R=2r\bigl(H_L+\tfr1nH_T\bigr)'-f\,f_{rr}+\tfr1kB\sigma=O(r^{-\delta}),\]
+as $B$ is bounded. So $r^{4-n}(W'+2n^2\nn Q^2r^{-n}\ab)\to0$ by \eqref{WG}, with $\delta>2$. Next, $\ha_t=a_t+\frac{i\om}ka_S+X^rF^0_{rt}=O(r^{1-\delta'})+O(r^{3-\delta-n})\to0$, with $\delta'>1$, so $r^{4-n}\ab'\to0$ by \eqref{Mx}. Differentiation of \eqref{u} gives
+\begin{equation}\label{up}u_+'=r^{n-2}(2rG'-R)+A_0H_+\ab',\qquad u_-'=nA_0r^{n-2}(2rG'-R)-4nQ^2H_-\ab' .\end{equation}
+Hence $r^{4-n}u_\pm'\to0$, that is, $p_\pm u_\pm'\to0$. As the right side of \eqref{me} is $O(r^{-n})u_\pm$, integration from infinity gives the claim.\end{proof}
+For $n\ge5$ these conditions at infinity hold for all solutions for which $\int|u_\pm|^2/(fh_\pm^2)\,dr$ converges at infinity. For $n=2,3,4$ they are a choice, and it is the one that belongs to a fixed metric and a fixed potential at infinity.
+
+\section{Scalar type: positivity}\label{sP}
+In this section $r_h=1$, $L=r_h^2$ and $f$ is \eqref{fu}; $x=2M$. Then
+\begin{equation}\label{fp}f'(1)=(n+1)x-2nq-2K>0,\qquad L=x-q-K,\qquad A_0^2-(n+1)xA_0=4mq .\end{equation}
+\begin{lemma}\label{L5} For $m\ge0$, $q>0$ one has $H_\pm>0$ and $U_+\ge k^2$ on $[1,\infty)$.\end{lemma}
+\begin{proof} $H_->0$ is clear. The polynomial $z^2-(n+1)xz-4mq$ has at $z=2nq$ the value $2q[2n^2q-n(n+1)x-2m]\le-4q(nK+m)=-4qk^2<0$, so $2nq<A_0$, $H_+\ge1-2nq/A_0>0$ and $H_+$ increases.\end{proof}
+\begin{lemma}\label{L6} Let $P_1$ be a smooth function, $\mathsf w=-rH_-'/(\nn H_-)$. Then for $u=u_-$, $h=h_-$, $U=U_-=k^2(1-\frac{2\nn}n\mathsf w)$
+\begin{equation}\label{en}p|u'|^2+\frac{U|u|^2}{r^2h^2}+\Bigl(\frac{P_1|u|^2}{r\,h^2}\Bigr)'=p\Bigl|u'+\frac{P_1u}{rf}\Bigr|^2+\frac{C|u|^2}{r^2h^2},\qquad C=U+rP_1'-\nn P_1+2\nn\mathsf wP_1-\frac{P_1^2}f .\end{equation}
+There is a constant $\vt>0$ such that for $P_1=\vt(1-s)$, $m>0$, $C\ge0$ on $[1,\infty)$ and $\lim_{r\to\infty}C>0$.\end{lemma}
+\begin{proof} \eqref{en} follows from $rh'/h=\frac n2-1-\nn\mathsf w$. The rest is \cite[Sections~4 and~5]{CS}; we repeat it. With $B_1=nA_0/(2m)$, $\mathsf w=B_1s/(1+B_1s)$, and any number $\varphi>0$,
+\begin{equation}\label{C1}C=\Bigl[k^2-\nn\vt-\frac{\vt^2}\varphi\Bigr]+\frac{2\nn s}{1+B_1s}\Bigl[\vt-B_1\Bigl(\frac{k^2}n-\vt\Bigr)\Bigr]+\vt^2\Bigl[\frac1\varphi-\frac{(1-s)^2}f\Bigr].\end{equation}
+\emph{Step 1.} At fixed $A_0$ and $m$ the holes form a family with parameter $q$, along which $L$ decreases. With $a=\frac{A_0}{n+1}$, $\kappa_1=\frac{4m}{(n+1)A_0}$ one finds from \eqref{fp}
+\[\frac{\partial f}{\partial L}=r^2-\frac{\kappa_1s+s^2}{1+\kappa_1}\ge r^2-1\ge0,\qquad\frac{\partial f'(1)}{\partial q}=-\frac{4m}{A_0}-2n<0 .\]
+So $q\le q_e:=\frac{A_0(A_0-2K)}{2nA_0+4m}$, the value with $f'(1)=0$, and $f\ge f_e$, the function $f$ of that member.
+\emph{Step 2.} (i) Let $K=1$, write $k^2=l(l+\nn)$, $m=(l-1)(l+n)$ with real $l>1$, and let $A_0\le A_1:=2(l+n)$. The member with $L=0$ has $q_0=\frac{a-1}{1+\kappa_1}$, where $a\ge x=1+q+L\ge1$; and $q_0\le1$ means $A_0^2-2(n+1)A_0\le4m$, that is, $A_0\le A_1$. So $f\ge(1-s)(1-q_0s)\ge\varphi(1-s)^2$ with $\varphi=1$.
+(ii) In all other cases $q_e\ge K$. For the member with $f'(1)=0$ one has $(n+1)x=2(K+nq_e)$, $(n+1)L=\nn(q_e-K)$, and with $v=1-s$
+\[f_e-\varphi v^2=\frac{q_e-K}{n+1}\bigl(\nn r^2-\nn-2v-v^2\bigr)\ge0,\qquad\varphi=\frac{(n+2)q_e-K}{n+1}>0 .\]
+\emph{Step 3.} Let $\vt>0$ solve $\vt^2/\varphi+\nn\vt=k^2$. In \eqref{C1} the first bracket is $0$, the last is $\ge0$, and the middle one is $\ge0$ if and only if $\vt\ge A_0k^2/(2m+nA_0)$, that is, $A_0^2k^2\le\varphi(2m+nA_0)(2m+A_0)$. In case (i) $\vt=l$, and $A_0k^2/(2m+nA_0)$ increases in $A_0$ and is $l$ at $A_1$. In case (ii) the inequality is $\mathcal R(A_0)\ge0$ with
+\[\mathcal R(A)=(n+2)A^3+2[m-K(n+1)(n+2)]A^2-4mK(2n+3)A-8m^2K .\]
+For $K\le0$ all coefficients are $\ge0$. For $K=1$ $\mathcal R(A)=(A-A_1)[(n+2)A^2+2(l-1)(l+2n+2)A+4(l-1)^2(l+n)]\ge0$. Finally $s\to0$ and $f\to\infty$ give $C\to\vt^2/\varphi>0$.\end{proof}
+\begin{proposition}\label{PS} For $Q\ne0$ and every closed Einstein $N$ the kernel contains no scalar modes with $k^2>0$, $m>0$.\end{proposition}
+\begin{proof} Multiply \eqref{me} by $\bar u_\pm$ and integrate. By Lemma~\ref{Lends} there are no boundary terms. For $u_+$ all terms of $\int p|u'|^2+\frac{U_+|u|^2}{r^2h^2}+\frac{\om^2|u|^2}{fh^2}=0$ are $\ge0$ and $U_+\ge k^2$, so $u_+=0$. For $u_-$ add \eqref{en}; also $P_1|u|^2/(rh^2)$ vanishes at both ends, being $0$ at $r=1$ and $O(r^{-\nn})$. So
+\[-\om^2\int\frac{|u_-|^2}{fh_-^2}dr=\int\Bigl(p\,\Bigl|u_-'+\frac{P_1u_-}{rf}\Bigr|^2+\frac{C|u_-|^2}{r^2h_-^2}\Bigr)dr .\]
+Hence $C|u_-|^2=0$, $u_-=0$ for large $r$, and $u_-=0$. This includes $\om=0$. By Lemma~\ref{L4} and \eqref{split} $(h,a)=(\Lie_\xi g,i_\xi F+d\la)$ with $|\xi|=O(r^{2-\delta})$, $\la=O(r^{1-\delta'})$, and Lemma~\ref{L2} gives $(h,a)=0$.\end{proof}
+
+\section{Scalar type: \texorpdfstring{$l=1$}{l=1} and \texorpdfstring{$k=0$}{k=0}}\label{s01}
+\subsection{The case \texorpdfstring{$m=0$}{m=0}: \texorpdfstring{$l=1$}{l=1} on the round sphere}\label{s1}
+Let $K=1$, $k^2=n$, $Q\ne0$. There is no $H_T$. We put $H_T=0$ in Section~\ref{sS}, define $w$ by $k^2r^{n-2}\ha^a=\epsilon^{ba}D_bw$, $w=r^n{*d\ha}+(nG-\frac12F^c{}_c)e$, and for $\om=0$ $Z$ by \eqref{E4}. Now \eqref{E1} is not an equation. Here $A_0=2(n+1)M>0$ and $H_-=\frac{nA_0}2r^{-\nn}$. The fields of $\xi_a=T_aS$, $\xi_i=r^2\chi S_i$ are
+\begin{equation}\label{l1}(\Lie_\xi g)_{ab}=(D_aT_b+D_bT_a)S,\quad(\Lie_\xi g)_{ai}=(r^2D_a\chi-kT_a)S_i,\quad(\Lie_\xi g)_{ij}=2r^2\Bigl(\frac kn\chi+\frac{D^arT_a}r\Bigr)\gamma_{ij}S .\end{equation}
+
+\emph{Step 1: $u_+$ does not depend on the gauge.} The fields with $kT_a=r^2D_a\chi$ keep $f_a=0$. They change
+\begin{equation}\label{ch}kG\ \text{by}\ \chi+rf\chi',\quad kZ\ \text{by}\ 2r^2f\chi'+2rf\chi-r^2f'\chi,\quad kR\ \text{by}\ 2f(r^2\chi')'+f'r^2\chi',\quad k\ab\ \text{by}\ -\chi,\end{equation}
+so $\frac1nW$ by $\frac{A_0}kH_+\chi$, $u_+$ not at all, and $u_-$ by $\frac{nA_0^2}k\chi$. On $(r_h,\infty)$ choose $\chi$ such that \eqref{E1} holds; this is a linear ordinary differential equation of second order. Then \eqref{E2}--\eqref{me} hold with $m=0$, and $u_+$ satisfies \eqref{me}.
+
+\emph{Step 2: the ends.} In the original gauge $u_+$ is smooth on the disc, and we claim that the proof of Lemma~\ref{Lends} applies. It uses \eqref{Mx} for $\ha_t$ and the second equation \eqref{WG}, which is \eqref{E3} written with $W$. The Maxwell equations and, for $\om\ne0$, \eqref{E3} and \eqref{E4} do not need \eqref{E1}. For $\om=0$ \eqref{E4} is the definition of $Z$, and \eqref{E3} holds in the gauge of step~1. It is not changed by \eqref{ch} for any function $\chi(r)$: after multiplication by $k$ the coefficients of $\chi''$ and of $\chi'$ on both sides are $2r^nf$ and $(2n+2)r^{n-1}f+r^nf'$, and that of $\chi$ requires
+\[(n-2)r^{n-1}f'+r^nf''-2\nn r^{n-2}(f-1)=2n\nn Q^2r^{-n},\]
+which is an identity for \eqref{metric} with $K=1$. So \eqref{E3} holds in the original gauge. Hence $u_+=0$ as in Proposition~\ref{PS}; $H_+>0$ and $U_+\ge k^2$ by Lemma~\ref{L5}.
+
+\emph{Step 3: the mode is a gauge field for $r>r_h$.} In the gauge \eqref{E1} the solutions with $u_+=0$ are determined by $u_-$, so their space has dimension at most two. The fields with $r^2D^aD_a\chi+nrD^arD_a\chi+(n-2)\chi=0$ keep \eqref{E1}. They form a space of dimension two, on which $u_-=\frac{nA_0^2}k\chi$ is not zero. So these are all, and $(h,a)=(\Lie_\xi g,i_\xi F+d\la)$ for $r>r_h$, with $\la=-\frac1ka_SS$, which is smooth on $\M$; $\xi$ is smooth on $\M$ by \cite[Lemma~3]{NK}: $(\xi,d\xi^\flat)$ solves a linear first-order system with smooth coefficients along curves, and the bolt has codimension two.
+
+\emph{Step 4: infinity.} By Lemma~\ref{L1} and \eqref{l1} $kT_a=r^2D_a\chi-rf_a$ and $\chi+rf\chi'=kH_L+ff_r=O(r^{1-\delta})$. So $\chi=\chi_\infty+O(r^{-2})$ and $rf\chi'\to-\chi_\infty$, where $\chi_\infty=\mathrm{const}\cdot e^{i\om t}$, and
+\[\frac{h_{tt}}{fS}=\frac{2\partial_tT_t}f+f'T_r\longrightarrow-\frac{2\om^2+2}k\,\chi_\infty .\]
+The limit is zero and $\om$ is real, so $\chi_\infty=0$, $|\xi|=O(r^{1-\delta})$, $\la=O(r^{1-\delta'})$, and $(h,a)=0$ by Lemma~\ref{L2}.
+
+\subsection{The case \texorpdfstring{$k=0$}{k=0} and the exceptional curve}\label{s0}
+Here $S=1$, $h=f_{ab}dx^adx^b+2r^2H_L\gamma$, $a=a_bdx^b$, and $Q=0$ is allowed.
+
+(i) Consider metrics $g_2+\rho^2\gamma$ and fields $F$ on (disc)$\,\times N$ that solve \eqref{EM}. Then $e=\rho^n{*F}$ is constant by the Maxwell equation. The source in \eqref{EM} is a multiple of $g_2$ on the disc, so the trace-free part of $D_aD_b\rho$ vanishes, $*d\rho$ is a Killing field of $g_2$, and $2M=\rho^\nn(K+\rho^2-|d\rho|^2)+Q^2\rho^{-\nn}$ is constant. So a mode has two constants $(c_M,c_e)=\delta(M,e)$, which do not depend on the gauge; they are zero if $\om\ne0$.
+
+Let $(\dot g,\dot A)$ be the derivative of the charged Kottler family in the direction $(c_M,c_e)$, with $t$ rescaled so that its period stays $\beta$ and with $\phi=0$ at the bolt; after a family of diffeomorphisms that are the identity for large $r$ it is smooth on $\M$. For $(h_1,a_1)=(h-\dot g,a-\dot A)$ one has $\delta M=\delta e=0$. As in \cite[Section~6.3]{NK} it follows that $h_1=\Lie_\xi g$ with a smooth field $\xi=\xi^a\partial_a$; that argument uses only that ${*d\rho}$ is a Killing field of $g_2$ and that $\rho$ and $|d\rho|^2$ are not varied: at the bolt $\delta(2M)=0$ reads $r_h^\nn f'(r_h)\,\delta\rho=0$, so $\delta\rho=\zeta(r)$ for a smooth field $\zeta$, and in $h_1-\Lie_\zeta g$ neither $\rho$ nor $|d\rho|^2=f(\rho)$ is varied. Then $a_1-\Lie_\xi A$ has $\delta(\rho^n{*F})=0$ with fixed metric, so it is closed and equal to $d\la$ on the disc. Together
+\[(h,a)=(\dot g,\dot A)+(\Lie_\xi g,\ \Lie_\xi A+d\la).\]
+
+(ii) At infinity $\xi^r/r=H_L+O(r^{-n-1})\to0$ and $h_{tt}/f=2\,\delta\log\beta+2\partial_t\xi^t+f'\xi^r/f+o(1)\to0$. The mean over the circle gives $\delta\beta=0$. The integral of $a$ over the circle of radius $r$ is $\delta(\beta\Phi)+O(r^{-\nn})+\int\xi^rF_{rt}dt=\delta(\beta\Phi)+o(1)$, and $a_t=O(r^{1-\delta'})\to0$. So $\delta\Phi=0$.
+
+(iii) If $(c_M,c_e)=0$, then $\xi-\mathrm{const}\cdot\partial_t\to0$ and $\la+A(\xi)$ tends to a constant. As $\partial_t$ preserves $(g,A)$, Lemma~\ref{L2} gives $(h,a)=0$. So the space of these modes is mapped injectively into the kernel of the differential of $(M,e)\mapsto(\beta,\Phi)$.
+
+(iv) $(r_h,\Phi)$ are coordinates on the set of these black holes: $2M=r_h^\nn(K+r_h^2+q)$, $e=\nn r_h^\nn\Phi$, $q=-\frac{c\nn}n\Phi^2$, and at fixed $e$ $\partial M/\partial r_h=\frac12r_h^\nn f'(r_h)>0$. In these coordinates
+\[\beta=\frac{4\pi r_h}{(n+1)r_h^2+\nn(K-q)},\qquad\frac{\partial\beta}{\partial r_h}\Big|_\Phi=0\iff(n+1)r_h^2=\nn(K-q).\]
+As $q\ge0$, this needs $K=1$ and $q<1$, which is \eqref{crit}; and there the kernel of $d(\beta,\Phi)$ has dimension one.
+
+(v) \emph{Existence.} In the case \eqref{crit} let $\delta\beta=\delta\Phi=0$, $(c_M,c_e)\ne0$. Then $|\dot g|=O(r^{-n-1})$ and $|\dot A|=O(r^{-n})$ are in $L^2$. By Proposition~\ref{G} there is $\xi$ in $L^2$ with two derivatives such that $b(\dot g+\Lie_\xi g)=0$, and then $\la$ with $\divg(\dot A+i_\xi F+d\la)=0$, since the Laplacian on functions is invertible on $L^2$. So $(\dot g+\Lie_\xi g,\dot A+i_\xi F+d\la)$ is in the kernel of $P$. It is not zero because of $(c_M,c_e)$.
+
+\section{Vector and tensor type}\label{sV}
+\subsection{Vector type}
+Let $m_V=k_V^2-\nn K$. Then $\int|\Lie_V\gamma|^2=2m_V\int|V|^2$ and $\int|dV|^2=2(m_V+2\nn K)\int|V|^2$ (sums over all pairs of indices), so $m_V\ge0$ and $m_V+2\nn K\ge0$ for every closed Einstein $N$. Let $\Bv_a=f_a/r+k_V^{-1}D_aH_T$, without the second term if $m_V=0$, and $\mathfrak b={*d\Bv}$; $a=y\,V_idz^i$ does not change under $\xi=\la V$, because $i_\xi F=0$. For the metric $g_2+r^2\gamma_{ij}(dz^i+\Bv V^i)(dz^j+\Bv V^j)$ and the potential $A+yV_idz^i$ the second variation of the action whose Euler equations are \eqref{EM} is, up to a factor,
+\begin{equation}\label{S2}\int\Bigl(\tfr12r^{n+2}\mathfrak b^2+\tfr12m_Vr^n|\Bv|^2+2ce\,y\,\mathfrak b+c\,r^{n-2}|Dy|^2+c(m_V+2\nn K)r^{n-4}y^2\Bigr)dt\,dr .\end{equation}
+Its Euler equations are
+\begin{equation}\label{V}\epsilon^{ba}D_b\bigl(r^{n+2}\mathfrak b+2ce\,y\bigr)=m_Vr^n\Bv^a,\qquad D_a(r^{n-2}D^ay)=(m_V+2\nn K)r^{n-4}y+e\,\mathfrak b .\end{equation}
+(The two master potentials that follow from \eqref{V} are those printed in \cite{KI2}; programs~2 and~6.)
+\begin{proposition}\label{PV} The kernel contains no modes of vector type, for every closed Einstein $N$ and all $M,Q$.\end{proposition}
+\begin{proof} By Lemma~\ref{L1} $|\Bv|=O(r^{-\delta})$, $y=O(r^{1-\delta'})$. \emph{Let $m_V>0$, $Q\ne0$.} The function $z$ with $-2ce\,z=r^{n+2}\mathfrak b+2ce\,y$ is smooth on the disc and $\Bv^a=-\frac{2ce}{m_V}r^{-n}\epsilon^{ba}D_bz$, so with $-2ce^2=2n\nn Q^2$
+\begin{equation}\label{zy}D_a(r^{-n}D^az)=m_Vr^{-n-2}(z+y),\quad D_a(r^{n-2}D^ay)=(m_V+2\nn K)r^{n-4}y+2n\nn Q^2r^{-n-2}(z+y).\end{equation}
+Multiply by $\frac{2n\nn Q^2}{m_V}\bar z$ and by $\bar y$, integrate over the disc and add:
+\begin{equation}\label{sos}\int\Bigl(\tfr{2n\nn Q^2}{m_V}r^{-n}|Dz|^2+r^{n-2}|Dy|^2+(m_V+2\nn K)r^{n-4}|y|^2+2n\nn Q^2r^{-n-2}|z+y|^2\Bigr)dt\,dr=0 .\end{equation}
+The boundary terms are zero: $z'=O(r^{\nn-\delta})$, so $z$ is bounded and $r^{-n}fz'\bar z=O(r^{1-\delta})$, and $r^{n-2}fy'\bar y=O(r^{n+1-2\delta'})$. So $y$ and $z$ are constant, $y=0$ because $y\to0$, and $z=-y=0$. Then $\Bv=0$ and $(h,a)=(\Lie_\xi g,0)$ with $\xi_i=-\frac{r^2}{k_V}H_TV_i$, and Lemma~\ref{L2} applies.
+
+\emph{Let $m_V=0$, $Q\ne0$.} $V$ is a Killing field, so $K\ge0$, and $z$ is constant, which means $z=0$ if $\om\ne0$. The second equation \eqref{zy} holds. As $\Bv$ is smooth on the disc and $\Bv_t\to0$, Stokes gives $\int\mathfrak b\,dt\,dr=0$, that is $\int r^{-n-2}(z+y)=0$. Multiply this by $\bar z$ and the $y$ equation by $\bar y$ and add: \eqref{sos} holds without its first term. So $y=0$, $z=0$, $\mathfrak b=0$, $\Bv=d\la$ with $\la\to\la_\infty$ constant, $h=\Lie_\xi g$ with $\xi=(\la-\la_\infty)V$, and Lemma~\ref{L2} applies.
+
+\emph{Let $Q=0$.} The equations separate. That of $y$ gives $\int r^{n-2}|Dy|^2+(m_V+2\nn K)r^{n-4}|y|^2=0$, $y=0$. For $h$ see \cite[Section~6.1]{NK}.\end{proof}
+
+\subsection{Tensor type}
+The potential is not coupled \cite{KI2}. With $\kappa=\la_L-2\nn K$ the equation is $-r^{-n}(r^nf\psi')'+\frac{\om^2}f\psi+\frac\kappa{r^2}\psi=0$. Multiply by $r^n\bar\psi$ and integrate; $\psi=O(r^{-\delta})$. If $\kappa\ge0$, then $\psi=0$; this is \eqref{T1} for $K=0,-1$. For $K=1$ \eqref{low} and \eqref{hardy} hold for every charge (they are invariant under the scaling of Section~\ref{sG}), and give $\int r^nf|\psi'|^2>\frac{\nn^2}4\int r^{n-2}|\psi|^2$ if $\psi\ne0$. So $\kappa\ge-\frac{\nn^2}4$ is enough, that is, $\la_L\ge2\nn-\frac{\nn^2}4=\frac14(n-1)(9-n)$. If $N$ has constant curvature, then $\la_L=k_T^2+2nK$ with $-\nabla^2T=k_T^2T$, and $\kappa=k_T^2+2K$. This is positive for $K=1$ and $\ge0$ for $K=0$, and for $K=-1$ one has $k_T^2\ge n$ \cite[Section~6.2]{NK}, so $\kappa\ge n-2\ge0$.
+
+\subsection{Uncharged metrics and end of the proof}\label{sQ0}
+For $Q=0$ the kernel of $P$ is the sum of the kernel for $h$, which is described in \cite[Theorems~1 and~2]{NK} and agrees with Theorem~\ref{A}, and the space of $L^2$ harmonic one-forms $a$. The latter is zero. By Mazzeo's theorem \cite{Maz} (we quote it from \cite[Theorem~2.10]{dL}) the $L^2$ harmonic $j$-forms of a conformally compact metric on a manifold $\overline{\M}$ of dimension $n+2$ are isomorphic to $H^j(\overline{\M},\partial\M)$ for $j<\frac{n+1}2$; and $H^1(\overline{\M},\partial\M)\cong H_{n+1}(\mathbb R^2\times N)=0$ for every closed $N$ (with twisted coefficients if $N$ is not orientable). It can also be seen directly: the function $w=r^n{*d\ha}$ solves $(r^{2-n}fw')'=(k^2r^{-n}+\om^2r^{2-n}/f)w$ with $r^{4-n}w'\to0$, so $w=0$; for $k=0$ $r^n{*da}$ is constant and $\int da=0$; the vector type was treated above. For $Q\ne0$ the potential is coupled to the metric, and Mazzeo's theorem does not apply.
+
+\emph{Proof of Theorem~\ref{A}.} An element of the kernel is determined by its projections on modes. For $Q\ne0$ they vanish by Propositions~\ref{PS} and~\ref{PV} and Sections~\ref{s1}, \ref{s0}, except for \eqref{crit} and modes of tensor type. The tensor type gives \eqref{T1}.\hfill$\square$
+
+\section{Existence of black holes: proof of Theorem \ref{B}}\label{sB}
+\cite[Theorem~4.8]{CDK4} cannot be quoted, because its background is a vacuum metric. The proof is the same up to three points: $P$ is not self-adjoint, the gauge operator needs Proposition~\ref{G}, and the metrics are complex. $C^{j,\al}_\mu$ is the space of tensors whose frame components are $r^{-\mu}$ times functions bounded in $C^{j,\al}$ in the sense of \cite{Lee}. Let $\mathcal X^j=C^{j,\al}_1\oplus C^{j,\al}_{3/2}$ for pairs $(h,a)$. Note that $0<1<n+1$ and $1<\frac32<n$ for all $n\ge2$.
+
+\emph{Step 1: $P:\mathcal X^2\to\mathcal X^0$ is an isomorphism.} Let $P=P_0+P_c$, where $P_0$ is the sum of $\frac12(\Delta_L+2(n+1))$ and minus the Hodge Laplacian of $g$. By Lee \cite[Theorem~C, Propositions~D and~F]{Lee} $P_0$ is Fredholm of index zero here: the boundary has dimension $n+1$, the indicial radii are $\frac{n+1}2$ and $\frac{n+1}2-1$, the weights are allowed if $|\mu-\frac{n+1}2|$ is smaller, and $g$ need not be Einstein; $r^{-2}g$ is smooth up to the boundary. $P_c$ has order one and coefficients $O(r^{-n})$, so it maps $\mathcal X^2$ into $C^{1,\al}_{1+n}$, and this space is embedded compactly in $\mathcal X^0$. So $P$ has index zero. A mode of an element of its kernel has $|h|=O(r^{-1})$, $|a|=O(r^{-3/2})$ and is in $L^2$ by Lemma~\ref{L1}. So the kernel is zero by Theorem~\ref{A}. In the same way $\nabla^*\nabla-\Ric$ is an isomorphism $C^{2,\al}_1\to C^{0,\al}_1$ on one-forms by Proposition~\ref{G}, Lemma~\ref{L1} and \cite[Proposition~E]{Lee}, since $\Ric g+(n+1)g=O(r^{-2n})$, and $\Delta$ is one on functions, $C^{2,\al}_{3/2}\to C^{0,\al}_{3/2}$.
+
+\emph{Step 2: the reduced system.} Let $\chi(r)$ be a cut-off function, zero near the bolt and one for large $r$, $\hat g=g+\chi r^2\Theta$, $\hat A=A+\chi\theta$. As $f/r^2=1+O(r^{-2})$ has no term of order $1/r$, $\EE(\hat g,\hat A)=O(r^{-2})$ and $\JJ(\hat g,\hat A)=O(r^{-2})$, small with the data. For $(g',A')=(\hat g+h,\hat A+a)$ consider
+\begin{equation}\label{red}\EE(g',A')-\delta^*_{g'}\Xi=0,\qquad\JJ(g',A')+d\Sigma=0,\qquad\Sigma=\divg_{g'}(A'-\hat A),\end{equation}
+where $\Xi$ is the one-form of the harmonic gauge of $g'$ relative to $\hat g$, whose linear part is $b(h)$. For $\Theta=\theta=0$ the linearisation at $(h,a)=0$ is $P$. The implicit function theorem gives a unique small solution $(h,a)\in\mathcal X^2$ for small data.
+
+\emph{Step 3: \eqref{red} implies \eqref{EM}.} The metric $g'$ is complex, so there is no maximum principle, but isomorphisms form an open set. $\nabla'^\nu\JJ_\nu=0$ holds in the sense of distributions, so $\Delta'\Sigma=0$ weakly, $\Sigma\in C^{1,\al}_{3/2}$, and $\Sigma\in C^{2,\al}_{3/2}$ by interior estimates. As $\Delta'$ is close to $\Delta$, $\Sigma=0$ and $\JJ=0$. The contracted Bianchi identity now gives $b'(\delta^*_{g'}\Xi)=0$ weakly with $\Xi\in C^{1,\al}_1$, hence in $C^{2,\al}_1$, and this operator is close to $-\frac12(\nabla^*\nabla-\Ric)$, so $\Xi=0$.
+
+\emph{Step 4: symmetry and reality.} A map that preserves \eqref{red}, $(g,A)$, $\chi$ and the data preserves the solution, by uniqueness. So $\partial_t$ is a symmetry. Let $\tau(t)=-t$. As $\phi$ is imaginary, $(g,A)$ is invariant under $\tau^*$ followed by complex conjugation, and so are data with $\Theta_{tt},\Theta_{ij},\theta_i$ real and $\Theta_{ti},\theta_t$ imaginary. Hence $g'(\partial_t,\cdot)$ off $\partial_t$ and $A'(\partial_t)$ are imaginary and the other components are real, and $t=it_L$ gives real fields. If $\Theta_{ti}=0$, $\theta_i=0$, the data are also invariant under $(g,A)\mapsto(\tau^*g,-\tau^*A)$; so $g'_{ti}=0$ and $A'$ has only the component $A'_t$: the solution is static.
+
+\emph{Step 5: the horizon.} This is \cite[Section~5]{CDK4} with the potential added. Near the bolt $\hat g=g$ and $\hat A=A$ are smooth and \eqref{red} is elliptic, so $(g',A')$ is smooth there. Let $\kappa=2\pi/\beta$ and $\mathsf x+i\mathsf y=\sigma e^{i\kappa t}$ smooth coordinates of the disc near the bolt, $\sigma^2$ a smooth function of $r$; let $\omega_1=\mathsf xd\mathsf x+\mathsf yd\mathsf y$, $\omega_2=\mathsf xd\mathsf y-\mathsf yd\mathsf x$. A smooth function $\psi$ with $\psi(e^{i\vt}\mathsf z)=e^{ij\vt}\psi(\mathsf z)$, $j\ge0$, is $\mathsf z^j$ times a smooth function of $|\mathsf z|^2$ (Whitney). Applied to the components of the invariant tensors $g',A'$ this gives
+\[g'=p_0(d\mathsf x^2+d\mathsf y^2)+p_1\omega_1^2+p_2\omega_1\omega_2+2\omega_1\mu_1+2\omega_2\mu_2+\gamma',\qquad A'=a_1\omega_1+a_2\omega_2+A'_idz^i,\]
+where $p_i,a_i$, the one-forms $\mu_i,A'_idz^i$ and the metrics $\gamma'$ on $N$ depend smoothly on $\sigma^2$ and $N$, and by step 4 $p_2,\mu_2,a_2$ are imaginary, the others real. Put $\mathsf x=X$, $\mathsf y=iY$ with $X=\sigma\cosh\kappa t_L$, $Y=\sigma\sinh\kappa t_L$, that is, $t=it_L$. Then $\sigma^2=X^2-Y^2$, $\omega_1=XdX-YdY$, $\omega_2=i(XdY-YdX)$, $d\mathsf x^2+d\mathsf y^2=dX^2-dY^2$. So the Lorentzian metric and its potential are real and smooth for $X^2\ge Y^2$, $X>0$, up to and including $X=\pm Y$. There $\omega_1$ and $\omega_2$ are multiples of $dX\mp dY$, so the determinant of the metric is $-p_0^2\det\gamma'\ne0$, and $\partial_{t_L}=\kappa(X\partial_Y+Y\partial_X)$ is null and tangent to $X=\pm Y$. This is a Killing horizon of surface gravity $\kappa$, and the potential $A'(\partial_{t_L})$, a multiple of $a_2(X^2-Y^2)$, vanishes on it.\hfill$\square$
+
+\begin{corollary}\label{C} {\rm(a)} Let $N$ be a flat torus of dimension $n\ge2$, and let $(g,A)$ be the charged Kottler solution of any temperature $T>0$ and any potential $\Phi$. For every small function $\theta_t$ on $N$ (imaginary, as $\Phi$) there is a static black brane near $(g,A)$ with the same temperature, conformal infinity $[-dt_L^2+\gamma]$ and the potential $\Phi+\theta_t$ at infinity. {\rm(b)} The same holds for closed hyperbolic $N$, negative $M$ included, and {\rm(c)} for the round sphere near every charged Kottler solution that does not satisfy \eqref{crit}.\end{corollary}
+This is Theorem~\ref{B} with $\Theta=0$. Within the gauge and the neighbourhood of Theorem~\ref{B} the solution with data $\Theta=\theta=0$ is $(g,A)$ itself. So no other solutions with the same data at infinity branch off from the charged Kottler family there, except possibly on the curve \eqref{crit}. We make no statement about the isometry group of these solutions.
+
+\section{Programs, status, search for earlier work}\label{sE}
+\emph{Programs.} The proofs do not depend on them, except that the identities of Lemma~\ref{L4} are verified by program~1 and not printed. (1) \texttt{check\_reduction.py}: Lemma~\ref{L4}, the static case of \eqref{E3}, and the gauge changes \eqref{ch}. (2) \texttt{check\_full\_metric.py}: from the full metric and potential in Riemannian signature, that the solutions of \eqref{Mx}--\eqref{E6}, of \eqref{V} and of the tensor equation solve all linearised Einstein--Maxwell equations ($D=4$ with any $K$; $D=5,6$ with $K=0$). (3) \texttt{check\_converse.py}: for $\om\ne0$ the reduced equations follow from the full ones, and which of them do so for $l=1$. (4) \texttt{check\_static.py}: the static case from the full metric for general $n$ and $K$. Programs 1 to 4 use exact arithmetic modulo a prime with random values of all parameters. (5) \texttt{check\_gauge\_operator.py}: \eqref{nab} on Killing fields, exact, and $a_Ta_\eta>4k^2f$ at random points. (6) \texttt{check\_signs.py}: \eqref{V} against the printed potentials and against the slowly rotating Kerr--Newman--anti-de~Sitter solution, exact; the sign of $C$, \eqref{low}, and the Jacobian of Section~\ref{s0} in floating point. Each program contains a wrong variant that has to be rejected.
+
+\emph{Status.} Not peer reviewed; nobody outside the project has checked the proofs, and none of them is formalised. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
+
+\emph{Search.}
+On 24 December 2026 we looked through the titles of the papers that cite \cite{CDK,CDK4,CD,CDK3} in INSPIRE (14, 12, 10 and 10 records) and through the arXiv listings of November and December 2026 in gr-qc, math.DG and math-ph (5133 papers) and of December 2026 in hep-th (the 769 papers submitted there up to this day), and through the 1213 titles of November 2026 in hep-th, sorted by words in the title, and made a few queries in DataCite, GitHub and a web search engine. We found no theorem on the linearised Einstein--Maxwell operator, and none on the existence of black holes with prescribed data at infinity, for a charged background. The papers \cite{dL} and \cite{DK} became known to us only during this work, so others may be missing. Not searched: Google Scholar, MathSciNet, zbMATH, HAL. Klinger's thesis (Vienna, 2018) was not available to us.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}
+\bibitem{ACD} M.~T.~Anderson, P.~T.~Chru\'sciel, E.~Delay, Non-trivial, static, geodesically complete space-times with a negative cosmological constant II. $n\ge5$, in: AdS/CFT correspondence: Einstein metrics and their conformal boundaries, IRMA Lect.\ Math.\ Theor.\ Phys.\ 8 (2005) 165--204, arXiv:gr-qc/0401081.
+\bibitem{CS} A.~Canli, Charged static black holes with a cosmological constant: exactly one critical charge in every dimension $D\ge7$, preprint, version 3.0, 24 December 2026, \url{https://github.com/arhancanli/quantavane-charged-black-hole-stability}.
+\bibitem{NK} A.~Canli, Non-degeneracy of Riemannian Kottler metrics with negative cosmological constant, preprint, version 1.0, 24 December 2026, \url{https://github.com/arhancanli/quantavane-kottler-nondegeneracy}.
+\bibitem{CEJM1} A.~Chamblin, R.~Emparan, C.~V.~Johnson, R.~C.~Myers, Charged AdS black holes and catastrophic holography, Phys.\ Rev.\ D 60 (1999) 064018, arXiv:hep-th/9902170.
+\bibitem{CEJM2} A.~Chamblin, R.~Emparan, C.~V.~Johnson, R.~C.~Myers, Holography, thermodynamics and fluctuations of charged AdS black holes, Phys.\ Rev.\ D 60 (1999) 104026, arXiv:hep-th/9904197.
+\bibitem{CD} P.~T.~Chru\'sciel, E.~Delay, Non-singular spacetimes with a negative cosmological constant: II. Static solutions of the Einstein--Maxwell equations, Lett.\ Math.\ Phys.\ 107 (2017) 1391--1407, arXiv:1612.00281.
+\bibitem{CDK3} P.~T.~Chru\'sciel, E.~Delay, P.~Klinger, Non-singular spacetimes with a negative cosmological constant: III. Stationary solutions with matter fields, Phys.\ Rev.\ D 95 (2017) 104039, arXiv:1701.03718.
+\bibitem{CDK4} P.~T.~Chru\'sciel, E.~Delay, P.~Klinger, Non-singular spacetimes with a negative cosmological constant: IV. Stationary black hole solutions with matter fields, Class.\ Quant.\ Grav.\ 35 (2018) 035007, arXiv:1708.04947.
+\bibitem{CDK} P.~T.~Chru\'sciel, E.~Delay, P.~Klinger, On non-degeneracy of Riemannian Schwarzschild--anti de~Sitter metrics, Adv.\ Theor.\ Math.\ Phys.\ 23 (2019) 1215--1269, arXiv:1710.07597.
+\bibitem{Co} M.~S.~Costa, L.~Greenspan, M.~Oliveira, J.~Penedones, J.~E.~Santos, Polarised black holes in AdS, Class.\ Quant.\ Grav.\ 33 (2016) 115011, arXiv:1511.08505.
+\bibitem{De} E.~Delay, Symmetry breaking Poincar\'e--Einstein metrics and non-extendable boundary Killing fields, preprint, 23 November 2026, arXiv:2611.30754.
+\bibitem{dL} L.~L.~de~Lima, Einstein--Yang--Mills fields in conformally compact manifolds, preprint, 2023, arXiv:2304.05373.
+\bibitem{DK} A.~Donos, P.~Kailidis, One-loop thermodynamics and classical transport in near-extremal black branes, preprint, 23 December 2026, arXiv:2612.39720.
+\bibitem{GH} G.~W.~Gibbons, S.~A.~Hartnoll, A gravitational instability in higher dimensions, Phys.\ Rev.\ D 66 (2002) 064024, arXiv:hep-th/0206202.
+\bibitem{HR} C.~A.~R.~Herdeiro, E.~Radu, Static Einstein--Maxwell black holes with no spatial isometries in AdS space, Phys.\ Rev.\ Lett.\ 117 (2016) 221102, arXiv:1606.02302.
+\bibitem{HST} G.~T.~Horowitz, J.~E.~Santos, D.~Tong, Further evidence for lattice-induced scaling, JHEP 11 (2012) 102, arXiv:1209.1098.
+\bibitem{Kl} P.~Klinger, Non-degeneracy of Riemannian Schwarzschild--anti de~Sitter metrics: Birkhoff-type results in linearized gravity, preprint, 2018, arXiv:1806.05023.
+\bibitem{Ko} H.~Kodama, Perturbative uniqueness of black holes near the static limit in all dimensions, Prog.\ Theor.\ Phys.\ 112 (2004) 249--274, arXiv:hep-th/0403239.
+\bibitem{KI2} H.~Kodama, A.~Ishibashi, Master equations for perturbations of generalized static black holes with charge in higher dimensions, Prog.\ Theor.\ Phys.\ 111 (2004) 29--73, arXiv:hep-th/0308128.
+\bibitem{KMRRT} M.~Kolanowski, D.~Marolf, I.~Rakic, M.~Rangamani, G.~J.~Turiaci, Looking at extremal black holes from very far away, preprint, 2024, arXiv:2409.16248.
+\bibitem{Lee} J.~M.~Lee, Fredholm operators and Einstein metrics on conformally compact manifolds, Mem.\ Amer.\ Math.\ Soc.\ 183 (2006), no.~864, arXiv:math/0105046.
+\bibitem{Li} A.~Lichnerowicz, G\'eom\'etrie des groupes de transformations, Dunod, Paris 1958.
+\bibitem{Maz} R.~Mazzeo, The Hodge cohomology of a conformally compact metric, J.\ Differential Geom.\ 28 (1988) 309--339.
+\bibitem{MS} R.~Monteiro, J.~E.~Santos, Negative modes and the thermodynamics of Reissner--Nordstr\"om black holes, Phys.\ Rev.\ D 79 (2009) 064006, arXiv:0812.1767.
+\bibitem{Ob} M.~Obata, Certain conditions for a Riemannian manifold to be isometric with a sphere, J.\ Math.\ Soc.\ Japan 14 (1962) 333--340.
+\bibitem{PL} C.~S.~Pe\c{c}a, J.~P.~S.~Lemos, Thermodynamics of Reissner--Nordstr\"om--anti-de~Sitter black holes in the grand canonical ensemble, Phys.\ Rev.\ D 59 (1999) 124007, arXiv:gr-qc/9805004.
+\bibitem{Us} M.~Usula, Yang--Mills connections on conformally compact manifolds, Lett.\ Math.\ Phys.\ 111 (2021), article 56.
+\end{thebibliography}
+\end{document}

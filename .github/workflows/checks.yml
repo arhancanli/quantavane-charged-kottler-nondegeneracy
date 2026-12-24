@@ -1,0 +1,46 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numpy (used by check_static.py only)
+        run: python3 -m pip install numpy
+      - name: From the reduced equations to the master equations (Sections 4 and 6.1)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_reduction.py $seed; done
+      - name: Linearised Einstein-Maxwell equations from the full metric and potential
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_full_metric.py $seed; done
+      - name: The converse at a point
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_converse.py $seed; done
+      - name: The static case for general n
+        run: |
+          for seed in 1 2; do ./run_and_check.sh python3 check_static.py $seed general; ./run_and_check.sh python3 check_static.py $seed l1; done
+      - name: The gauge operator (Section 3)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_gauge_operator.py $seed; done
+      - name: Vector type, exceptional curve, signs (Sections 5 to 7)
+        run: |
+          for seed in 1 2 3; do ./run_and_check.sh python3 check_signs.py $seed; done
+      - name: The checker rejects a failing program
+        run: |
+          if ./run_and_check.sh python3 -c "print('RESULT 1 FAILED')"; then exit 1; fi
+          if ./run_and_check.sh python3 -c "print('RESULT ALL CHECKS PASSED'); raise SystemExit(1)"; then exit 1; fi
